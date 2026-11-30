@@ -1,6 +1,12 @@
 {
   "data": [
     {
+      "text": "In case you missed it.",
+      "url": "https://twitter.com/desiacadpod/status/2126169670583714210",
+      "timestamp": "",
+      "type": "quote"
+    },
+    {
       "text": "🥲",
       "url": "https://twitter.com/desiacadpod/status/2120415128466206864",
       "timestamp": "",
@@ -412,7 +418,7 @@
       ]
     }
   ],
-  "total_count": 49,
-  "new_tweets_added": 0,
-  "last_updated": "2026-11-23T04:52:18.177562"
+  "total_count": 50,
+  "new_tweets_added": 1,
+  "last_updated": "2026-11-30T05:17:28.597186"
 }

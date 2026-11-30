@@ -1,6 +1,12 @@
 {
   "tweets": [
     {
+      "text": "In case you missed it.",
+      "url": "https://twitter.com/desiacadpod/status/2126169670583714210",
+      "timestamp": "",
+      "type": "quote"
+    },
+    {
       "text": "Season 14 starts with a bang! Megh, Vatsal and friend of the pod Richa (from @PCCIpod) are joined by Dr. Himanish Ganjoo (@himganj153). In this two part conversation, we cover Himanish’s academic journey, love for cosmology and cricket analytics. \nPart 1👇🏽\nhttps://open.spotify.com/episode/06XCMzvIRbCB2x5MglPcPj?si=To5LmbJdQPiqcCk1GH-m6w&utm_source=copy-link",
       "url": "https://twitter.com/desiacadpod/status/2113463948443820160",
       "timestamp": "",
@@ -44,6 +50,6 @@
     }
   ],
   "username": "desiacadpod",
-  "extracted_at": "2026-11-23T04:52:18.172769",
-  "count": 7
+  "extracted_at": "2026-11-30T05:17:28.592948",
+  "count": 8
 }
